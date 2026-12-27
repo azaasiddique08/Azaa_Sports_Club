@@ -6,7 +6,7 @@
 
 ### Your club. Your sport. Your website — live in an afternoon.
 
-**[👉 See the live demo](https://community-sports-club.vercel.app/)**
+**[👉 Visit the live site](https://community-sports-club.vercel.app/)**
 
 Fixtures, results, news and teams for any school or community club,<br>
 on every phone, tablet and laptop. Free to host, safe for students, and yours to change.
